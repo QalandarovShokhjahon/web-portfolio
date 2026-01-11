@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>BekmirzayevDev</title>
+  </head>
+  <body style="font-family: 'Roboto', sans-serif">
+    <!-- NAVBAR -->
+    <nav
+      class="flex items-center justify-between px-[10%] py-5 sticky inset-0 bg-black/50 z-50 backdrop-blur-2xl shadow-md shadow-orange-500"
+    >
+      <a href="#">
+        <img src="./images/LOGO.svg" alt="logo" />
+      </a>
+      <ul
+        class="flex items-center justify-between gap-10 text-[#959595] font-medium text-[20px] leading-[100%] tracking-[3%] text-justify"
+      >
+        <li>
+          <a class="hover:text-orange-500 text-orange-500" href="#">Home</a>
+        </li>
+        <li>
+          <a class="hover:text-orange-500" href="#services">Services</a>
+        </li>
+        <li>
+          <a class="hover:text-orange-500" href="#">About me</a>
+        </li>
+        <li>
+          <a class="hover:text-orange-500" href="#">Portfolio</a>
+        </li>
+        <li>
+          <a class="hover:text-orange-500" href="#">Contact me</a>
+        </li>
+      </ul>
+      <button
+        class="bg-linear-95 from-[#fd6f00] to-[#e46400] text-while rounded-lg font-semibold py-3 px-10"
+      >
+        Hire Me
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="container flex items-center justify-between">
+      <!-- LEFT -->
+      <div>
+        <p
+          class="font-semibold text-2xl text-[#707070] text-[24px] leading-[100%] tracking-[3%]"
+        >
+          Hi I am
+        </p>
+        <h2
+          class="text-3xl font-semibold text-[#959595] mt-2.5 font-bold text-[28px] leading-[100%] tracking-[3%]"
+        >
+          Mahmood Fazile
+        </h2>
+
+        <h1
+          class="mt-6 mb-4 font-bold text-orange-500 mt-4 font-black text-[70px] leading-[100%] tracking-[3%]"
+        >
+          UI/UX designer
+        </h1>
+
+        <!-- SOCIAL -->
+        <div class="flex gap-4 mt-6 text-gray-400">
+          <img src="./images/instagram.svg" alt="instagram" />
+          <img src="./images/linkedin.svg" alt="instagram" />
+          <img src="./images/instagram.svg" alt="instagram" />
+          <img src="./images/instagram.svg" alt="instagram" />
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="flex gap-4 mt-8">
+          <button
+            class="bg-orange-500 text-white px-10 py-3 rounded-lg font-semibold hover:bg-orange-400 font-bold text-[20px] leading-[100%] tracking-[3%] text-justify"
+          >
+            Hire Me
+          </button>
+
+          <a
+            href="#"
+            download
+            class="border border-gray-500 px-6 py-3 rounded-lg hover:border-orange-500 font-bold text-[20px] leading-[100%] tracking-[3%] text-justify text-[#959595]"
+          >
+            Download CV
+          </a>
+        </div>
+
+        <!-- STATS -->
+        <div
+          class="flex gap-12 mt-12 bg-[rgba(255,255,255,0.05)] p-6 rounded-xl w-fit"
+        >
+          <div class="pt-1 pr-8 pb-1 border-r">
+            <h3
+              class="text-orange-500 font-bold font-extrabold text-[24px] leading-[100%] tracking-[3%] text-justify"
+            >
+              5+
+            </h3>
+            <p
+              class="text-[#dfdfdf] font-bold text-justify font-bold text-[20px] leading-[100%] tracking-[3%]"
+            >
+              Experiences
+            </p>
+          </div>
+          <div class="pt-1 pr-8 pb-1 border-r">
+            <h3
+              class="text-orange-500 font-bold font-extrabold text-[24px] leading-[100%] tracking-[3%] text-justify"
+            >
+              20+
+            </h3>
+            <p
+              class="text-[#dfdfdf] font-bold text-justify font-bold text-[20px] leading-[100%] tracking-[3%]"
+            >
+              Project done
+            </p>
+          </div>
+          <div class="pt-1 pr-8 pb-1">
+            <h3
+              class="text-orange-500 font-bold font-extrabold text-[24px] leading-[100%] tracking-[3%] text-justify"
+            >
+              80+
+            </h3>
+            <p
+              class="text-[#dfdfdf] font-bold text-justify font-bold text-[20px] leading-[100%] tracking-[3%]"
+            >
+              Happy Clients
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="relative flex justify-center">
+        <div
+          class="absolute bg-[#1c1c1c] rounded-full w-[618px] h-[618px] top-[163px] right-[0px]"
+        ></div>
+
+        <img
+          src="./images/Man.png"
+          alt="Profile"
+          class="relative left-[-45px] z-10 object-cover w-[520px] h-[781px] rounded-[244px]"
+        />
+      </div>
+    </section>
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="container text-center">
+      <h2
+        class="text-[40px] font-bold mt-[150px] mb-[18px] leading-[100%] tracking-[3%]"
+      >
+        Services
+      </h2>
+      <p
+        class="text-[#707070] font-medium text-[20px] leading-[160%] tracking-[3%]"
+      >
+        Lorem ipsum dolor sit amet consectetur. Imperdiet convallis blandit
+        felis ligula aliquam
+      </p>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6 px-6">
+        <!-- CARD -->
+        <div
+          class="bg-[#141414] p-6 rounded-xl duration-300 shadow-md hover:shadow-[#fd6400]"
+        >
+          <img
+            class="mx-auto"
+            src="images/service-logo.svg"
+            alt="service-logo"
+          />
+          <h3 class="font-bold text-2xl text-[#fd6400] mt-4 mb-2 text-center">
+            App Design
+          </h3>
+          <p class="text-[#575757] font-medium text-base text-center">
+            Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor sit amet
+            consectetur
+          </p>
+        </div>
+        <!-- CARD -->
+        <div
+          class="bg-[#141414] p-6 rounded-xl duration-300 shadow-md hover:shadow-[#fd6400]"
+        >
+          <img
+            class="mx-auto"
+            src="images/service-logo.svg"
+            alt="service-logo"
+          />
+          <h3 class="font-bold text-2xl text-[#fd6400] mt-4 mb-2 text-center">
+            App Design
+          </h3>
+          <p class="text-[#575757] font-medium text-base text-center">
+            Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor sit amet
+            consectetur
+          </p>
+        </div>
+        <!-- CARD -->
+        <div
+          class="bg-[#141414] p-6 rounded-xl duration-300 shadow-md hover:shadow-[#fd6400]"
+        >
+          <img
+            class="mx-auto"
+            src="images/service-logo.svg"
+            alt="service-logo"
+          />
+          <h3 class="font-bold text-2xl text-[#fd6400] mt-4 mb-2 text-center">
+            App Design
+          </h3>
+          <p class="text-[#575757] font-medium text-base text-center">
+            Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor sit amet
+            consectetur
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section class="container">
+      <div class="max-w-7xl mx-auto px-8">
+        <!-- Content -->
+        <div class="flex gap-20 items-center justify-space-between my-32">
+          <!-- LEFT IMAGE -->
+          <div
+            class="flex justify-center relative w-[523px] h-[676px] bg-[#1c1c1c] rounded-tl-[261px] rounded-tr-[261px] rounded-br-[12px] rounded-bl-[12px]"
+          >
+            <!-- Dark circle -->
+            <!-- <div
+              class="absolute w-[523px] h-[676px] bg-[#1c1c1c] rounded-tl-[261px] rounded-tr-[261px] rounded-br-[12px] rounded-bl-[12px]"
+            ></div> -->
+
+            <img
+              src="images/Man.png"
+              alt="About profile"
+              class="z-10 w-[566px] h-[808px] bottom-[0px] absolute grayscale"
+            />
+          </div>
+
+          <!-- RIGHT TEXT -->
+          <div class="max-w-xl">
+            <h2
+              class="text-[40px] font-bold mb-[18px] leading-[100%] tracking-[3%]"
+            >
+              About
+            </h2>
+            <p
+              class="font-medium text-xl tracking-normal text-justify text-[#959595]"
+            >
+              A software engineer, the modern-day architect of digital realms,
+              navigates the ethereal landscapes of code, sculpting intangible
+              structures that shape our technological world. With fingers poised
+              over keyboards like virtuoso pianists, they compose symphonies of
+              logic, their minds a labyrinth of algorithms and solutions.
+              <br /><br />
+              Their canvas is a screen, a vast expanse where lines of code dance
+              in intricate patterns, weaving the fabric of programs and
+              applications. Each keystroke is a brushstroke, crafting intricate
+              architectures and breathing life into innovative designs.
+              <br /><br />
+              In this digital atelier, they don the mantle of problem solvers,
+              confronting bugs and glitches like valiant knights in an
+              ever-evolving quest for perfection. Debugging becomes a noble
+              pursuit, unraveling the mysteries hidden within the tangled webs
+              of code.
+            </p>
+
+            <!-- Button -->
+            <button
+              class="mt-8 bg-orange-500 hover:bg-orange-400 text-white px-6 py-3 rounded-lg font-semibold flex items-center gap-2"
+            >
+              <img src="./images/Download.svg" alt="Download" /> Download CV
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section id="portfolio" class="px-12 py-20 text-center">
+      <h2 class="text-4xl font-bold mb-12">Portfolio</h2>
+      <div class="flex justify-center gap-4 mb-12">
+        <button class="bg-orange-500 px-6 py-2 rounded">All</button>
+        <button
+          class="bg-[rgba(255,_255,_255,_0.08)] px-6 py-2 rounded hover:bg-gray-700"
+        >
+          JavaScript
+        </button>
+        <button
+          class="bg-[rgba(255,_255,_255,_0.08)] px-6 py-2 rounded hover:bg-gray-700"
+        >
+          React.js
+        </button>
+        <button
+          class="bg-[rgba(255,_255,_255,_0.08)] px-6 py-2 rounded hover:bg-gray-700"
+        >
+          Next.js
+        </button>
+        <button
+          class="bg-[rgba(255,_255,_255,_0.08)] px-6 py-2 rounded hover:bg-gray-700"
+        >
+          Node.js
+        </button>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- JavaScript Projects -->
+        <div class="portfolio-item" data-categories="javascript">
+          <img
+            src="https://picsum.photos/450/300?random=1"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="JavaScript Project 1"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              JavaScript App 1
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              JavaScript
+            </p>
+          </div>
+        </div>
+        
+        <div class="portfolio-item" data-categories="javascript">
+          <img
+            src="https://picsum.photos/450/300?random=2"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="JavaScript Project 2"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              JavaScript App 2
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              JavaScript
+            </p>
+          </div>
+        </div>
+
+        <!-- React.js Projects -->
+        <div class="portfolio-item" data-categories="react.js">
+          <img
+            src="https://picsum.photos/450/300?random=3"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="React.js Project 1"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              React App 1
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              React.js
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-categories="react.js">
+          <img
+            src="https://picsum.photos/450/300?random=4"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="React.js Project 2"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              React App 2
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              React.js
+            </p>
+          </div>
+        </div>
+
+        <!-- Next.js Projects -->
+        <div class="portfolio-item" data-categories="next.js">
+          <img
+            src="https://picsum.photos/450/300?random=5"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="Next.js Project 1"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Next.js App 1
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Next.js
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-categories="next.js">
+          <img
+            src="https://picsum.photos/450/300?random=6"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="Next.js Project 2"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Next.js App 2
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Next.js
+            </p>
+          </div>
+        </div>
+
+        <!-- Node.js Projects -->
+        <div class="portfolio-item" data-categories="node.js">
+          <img
+            src="https://picsum.photos/450/300?random=7"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="Node.js Project 1"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Node.js API 1
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Node.js
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-categories="node.js">
+          <img
+            src="https://picsum.photos/450/300?random=8"
+            class="rounded-lg hover:scale-105 transition w-full h-48 object-cover"
+            alt="Node.js Project 2"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Node.js API 2
+            </p>
+            <p class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]">
+              Node.js
+            </p>
+          </div>
+        </div>
+        <div>
+          <img
+            src="https://picsum.photos/450/300"
+            class="rounded-lg hover:scale-105 transition"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p
+              class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]"
+            >
+              Name Project
+            </p>
+            <p
+              class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]"
+            >
+              Categories
+            </p>
+          </div>
+        </div>
+        <div>
+          <img
+            src="https://picsum.photos/450/300"
+            class="rounded-lg hover:scale-105 transition"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p
+              class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]"
+            >
+              Name Project
+            </p>
+            <p
+              class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]"
+            >
+              Categories
+            </p>
+          </div>
+        </div>
+        <div>
+          <img
+            src="https://picsum.photos/450/300"
+            class="rounded-lg hover:scale-105 transition"
+          />
+          <div class="flex justify-between mt-4 px-2">
+            <p
+              class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]"
+            >
+              Name Project
+            </p>
+            <p
+              class="font-[Lato] font-bold text-[16px] leading-[160%] tracking-[3%] text-justify capitalize text-[rgba(198,_198,_198,_1)]"
+            >
+              Categories
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-20 max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-10">Contact me</h2>
+      <div class="bg-[#141414] p-8 rounded-xl shadow-lg">
+        <form id="contactForm" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-gray-300 mb-2">Ismingiz</label>
+              <input type="text" id="name" name="name" required 
+                class="w-full px-4 py-3 bg-[#1e1e1e] border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white"
+                placeholder="Ismingizni kiriting">
+            </div>
+            <div>
+              <label for="email" class="block text-gray-300 mb-2">Email</label>
+              <input type="email" id="email" name="email" required
+                class="w-full px-4 py-3 bg-[#1e1e1e] border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white"
+                placeholder="Email manzilingiz">
+            </div>
+          </div>
+          <div>
+            <label for="message" class="block text-gray-300 mb-2">Xabar</label>
+            <textarea id="message" name="message" rows="4" required
+              class="w-full px-4 py-3 bg-[#1e1e1e] border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white"
+              placeholder="Xabaringizni yozing..."></textarea>
+          </div>
+          <button type="submit"
+            class="w-full bg-orange-500 text-white font-semibold py-3 px-6 rounded-lg hover:bg-orange-600 transition duration-300">
+            Xabarni yuborish
+          </button>
+        </form>
+        <div id="formMessage" class="mt-4 text-center hidden"></div>
+      </div> 
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-black py-12 text-center border-t border-gray-900">
+      <p class="text-gray-600 text-sm">
+        © 2024 UI/UX Designer. All Rights Reserved.
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
