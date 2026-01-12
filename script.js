@@ -1,3 +1,40 @@
+// Mobile Menu Functionality
+document.addEventListener('DOMContentLoaded', function() {
+    // Mobile Menu Elements
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const closeMenuBtn = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const body = document.body;
+
+    // Toggle mobile menu
+    function toggleMenu() {
+        mobileMenu.classList.toggle('active');
+        mobileOverlay.classList.toggle('active');
+        body.classList.toggle('menu-open');
+    }
+
+    // Event Listeners for mobile menu
+    if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', toggleMenu);
+    if (closeMenuBtn) closeMenuBtn.addEventListener('click', toggleMenu);
+    if (mobileOverlay) mobileOverlay.addEventListener('click', toggleMenu);
+
+    // Close menu when clicking on a nav link
+    document.querySelectorAll('.mobile-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+            if (mobileMenu && mobileMenu.classList.contains('active')) {
+                toggleMenu();
+            }
+        });
+    });
+
+    // Close menu on window resize if it's larger than mobile
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1024 && mobileMenu && mobileMenu.classList.contains('active')) {
+            toggleMenu();
+        }
+    });
+
 // Portfolio Filter Functionality
 // Telegram Bot Configuration
 const BOT_TOKEN = '8574561342:AAGKcNcwstDJxw-0BYDdEaxowjYfQVZqEGg'; // Replace with your Telegram bot token
@@ -28,7 +65,9 @@ async function sendToTelegram(message) {
   }
 }
 
-document.addEventListener('DOMContentLoaded', function() {
+
+
+    // Portfolio Filter Functionality
     const filterButtons = document.querySelectorAll('#portfolio button');
     const portfolioItems = document.querySelectorAll('#portfolio .grid > div');
     const portfolioImages = document.querySelectorAll('#portfolio .grid img');
